@@ -1,0 +1,11 @@
+Machine Learning Basics
+
+Machine learning (ML) is a branch of artificial intelligence that focuses on teaching computers to learn from data. Instead of giving the computer step-by-step instructions, we provide examples and let the system discover patterns by itself. This approach makes machine learning extremely powerful in tasks that are too complex for traditional programming methods, such as recognizing faces, predicting stock market trends, or detecting fraud.
+
+Machine learning can be divided into three main categories: supervised learning, unsupervised learning, and reinforcement learning. In supervised learning, the model is trained using labeled data. This means that for each input example, the desired output is already known. The model learns to map inputs to outputs by minimizing the error during training. Supervised learning is used in applications like spam detection, price prediction, or medical diagnosis.
+
+Unsupervised learning, on the other hand, deals with data that has no predefined labels. The model tries to find hidden patterns, clusters, or structures within the dataset. Techniques like clustering and dimensionality reduction fall under this category. These methods are widely used in marketing segmentation, anomaly detection, and data compression.
+
+Reinforcement learning involves training an agent to make decisions through interactions with an environment. The agent receives rewards or penalties based on its actions, and its goal is to maximize cumulative rewards. This technique is the foundation of systems like game-playing AI, robotic control, and autonomous navigation.
+
+Machine learning models require careful evaluation and tuning. Metrics such as accuracy, precision, recall, and F1-score help assess model performance. Overfitting—when a model performs well on training data but poorly on new data—is a major challenge. Techniques like cross-validation, regularization, and early stopping are used to address this issue. As ML continues to advance, its applications grow across industries, transforming how organizations operate and make decisions.
